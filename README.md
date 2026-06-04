@@ -6,6 +6,7 @@ I wanted something that felt calm and polished—not another generic dark-mode t
 
 **Live focus:** Full Stack Developer with AI — MERN apps, RAG/LLM work, and production deployments on Render and Streamlit.
 
+Deploy Link:https://portfolio-ti86.onrender.com
 ---
 
 ## What’s on the site
